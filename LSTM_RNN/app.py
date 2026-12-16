@@ -7,7 +7,7 @@ from tensorflow.keras.preprocessing.sequence import pad_sequences
 #Load the LSTM Model
 from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
-model=load_model('next_word_lstm.h5')
+model=load_model(BASE_DIR / 'next_word_lstm.h5')
 
 #3 Laod the tokenizer
 with open('tokenizer.pickle','rb') as handle:
